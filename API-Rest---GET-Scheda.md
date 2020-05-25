@@ -13,16 +13,17 @@ Consente di avere l’elenco dei clienti che hanno utilizzato una determinata sc
 ## Risposte
 <table>
 <tr>
-<th>Codice</th>
-<th>Descrizione</th>
-<th>Schema</th>
+  <th>Codice</th>
+  <th>Descrizione</th>
+  <th>Schema</th>
 </tr>
 <tr>
-<td>200</td>
-<td>Elenco delle persone</td>
-<td>
-<pre>
-`<xs:element name=“clienti”>
+  <td>200</td>
+  <td>Elenco delle persone</td>
+  <td>
+
+```xml
+<xs:element name=“clienti”>
     <xs:complexType>
         <xs:sequence>
             <xs:element name=“cliente” minOccurs=“0” maxOccurs=“unbounded”>
@@ -38,7 +39,22 @@ Consente di avere l’elenco dei clienti che hanno utilizzato una determinata sc
             </xs:element>
         </xs:sequence>
     </xs:complexType>
-</xs:element>`
-</pre>
-</td>
+</xs:element>
+```
+
+  </td>
+</tr>
+  <td>403</td>
+  <td>Non autorizzato alla richiesta</td>
+  <td></td>
+</tr>
+</tr>
+  <td>404</td>
+  <td>Scheda non trovata</td>
+  <td></td>
+</tr>
+</tr>
+  <td>defualt</td>
+  <td>Errore non previsto</td>
+  <td></td>
 </tr>
