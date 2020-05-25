@@ -32,3 +32,9 @@ Il sito permetterá, da un lato agli amministratori degli enti di gestire la pag
 Per rendere piú chiara l'idea, il principio di funzionamento (attivazione/associazione) é simile a quello dei terminali messi a disposizione dall'Esselunga (in allegato la foto):
 
 ![https://www.caveri.it/sites/default/files/u4/esselunga_presto_spesa.jpg](https://www.caveri.it/sites/default/files/u4/esselunga_presto_spesa.jpg)
+
+# Come funziona?
+Il progetto presenta un'architettura divisa in tre parti:
+* [un server centrale](https://github.com/TheFedelino01/Proggy/wiki/Server)
+* schede intelligenti
+* sito web
