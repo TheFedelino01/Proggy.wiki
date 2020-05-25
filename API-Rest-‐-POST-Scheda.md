@@ -6,9 +6,38 @@ Registra una scheda
 Consente registrare una nuova scheda presso un determinato ente
 
 ## Parametri
-| Nome | Collocato in | Descrizione | Richiesto | Schema |
-| --- | --- | --- |--- | --- |
-| scheda | body | scheda da associare | Sì | `xs:integer` |
+<table>
+<thead>
+  <tr>
+    <th>Nome</th>
+    <th>Collocato in</th>
+    <th>Descrizione</th>
+    <th>Richiesto</th>
+    <th>Schema</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+      <td>Scheda</td>
+      <td>body</td>
+      <td>Informazioni della scheda da rgistrare</td>
+      <td>Sì</td>
+      <td>
+
+```xml
+<xs:element name=“clienti”>
+   <xs:complexType>
+       <xs:sequence>
+	    <xs:element name=“idScheda” type=“xs:integer” />
+	    <xs:element name=“idEnte” type=“xs:integer” />
+       </xs:sequence>
+   </xs:complexType>
+</xs:element>
+```
+</td>
+  </tr>
+</tbody>
+</table>
 
 ## Risposte
 <table>
