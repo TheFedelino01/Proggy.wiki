@@ -6,7 +6,7 @@ Il Web Service è stato realizzato utilizzando [Jersey](https://eclipse-ee4j.git
 | Metodo HTTP | Path | Descrizione|
 | --- | --- | --- |
 | GET | /api/devices | [Elenco clienti che l'hanno utilizzata](https://github.com/TheFedelino01/Proggy/wiki/API_Rest_GET_Scheda) |
-| POST | /api/devices |  [Registra una nuova scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST Scheda)|
+| POST | /api/devices |  [Registra una nuova scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST-Scheda)|
 | DELETE| /api/devices/{idScheda} | [Elimina una scheda](https://github.com/TheFedelino01/Proggy/wiki/API_Rest_DELETE_Scheda) |
 | POST | /api/devices/associa |  [Associa una scheda a un cliente](https://github.com/TheFedelino01/Proggy/wiki/API_Rest_Associa_Scheda)|
 | PUT | /api/devices/dissocia |  [Dissocia una scheda da un cliente](https://github.com/TheFedelino01/Proggy/wiki/API_Rest_Dissocia_Scheda)|
