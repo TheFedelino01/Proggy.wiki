@@ -48,12 +48,12 @@ Consente di avere l’elenco dei clienti che hanno utilizzato una determinata sc
   <td>Non autorizzato alla richiesta</td>
   <td></td>
 </tr>
-</tr>
+<tr>
   <td>404</td>
   <td>Scheda non trovata</td>
   <td></td>
 </tr>
-</tr>
+<tr>
   <td>defualt</td>
   <td>Errore non previsto</td>
   <td></td>
