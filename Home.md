@@ -17,9 +17,9 @@ Questo perché risultano essere informazioni utili quando, all'interno di un edi
 
 ## Quali sono le sue caratteristiche?
 Le caratteristiche che lo contraddistinguono dagli altri badge e lo rendono "intelligente" sono 3:
-*** Geolocalizzazione Indoor**
-*** Rilevazione Cadute **
-*** Punti di raccolta Smart/Intelligenti**
+* Geolocalizzazione Indoor
+* Rilevazione Cadute 
+* Punti di raccolta Smart/Intelligenti
 
 É possibile, mediante l'utilizzo di una tecnica chiamata Trillaterarion che fa uso degli Access Point presenti in un ambiente, geolocalizzare le schede senza ricorrere al GPS, spesso impossibile da utilizzare negli spazi chiusi.
 É in grado, inoltre, di rilevare le cadute e chiamare le persone che, avvisate dall'accaduto, possano agire di conseguenza per soccorrere l'utilizzatore.
