@@ -31,4 +31,4 @@ Per adattare il progetto alla situazione di emergenza del COVID-19 abbiamo pensa
 Il sito permetterá, da un lato agli amministratori degli enti di gestire la pagina virtuale dell'ente e dall'altro, permetterá agli utenti (una volta registrati) di prenotare una visita presso l'Ente (con fasce orarie). Di conseguenza, una volta prenotato, riceveranno un QR Code online che dovranno esibire una volta arrivati all'Ente. Con il QR personale potranno riscattare la scheda la quale sará associata con le informazioni dell'utente e utilizzabile presso l'intera struttura dell'Ente.
 Per rendere piú chiara l'idea, il principio di funzionamento (attivazione/associazione) é simile a quello dei terminali messi a disposizione dall'Esselunga (in allegato la foto):
 
-https://www.caveri.it/sites/default/files/u4/esselunga_presto_spesa.jpg
+![https://www.caveri.it/sites/default/files/u4/esselunga_presto_spesa.jpg](https://www.caveri.it/sites/default/files/u4/esselunga_presto_spesa.jpg)
