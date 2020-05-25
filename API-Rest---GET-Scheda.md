@@ -58,3 +58,12 @@ Consente di avere l’elenco dei clienti che hanno utilizzato una determinata sc
   <td>Errore non previsto</td>
   <td></td>
 </tr>
+</table>
+
+### Query
+```sql
+SELECT Cliente.id, nome, cognome, dataOraInizio, dataOraFine
+FROM Cliente
+   INNER JOIN Utilizza ON (Cliente.id = Utilizza.idCliente)
+WHERE Utilizza.idScheda = [idScheda]
+```
