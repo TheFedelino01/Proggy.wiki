@@ -5,12 +5,12 @@ Il Web Service è stato realizzato utilizzando [Jersey](https://eclipse-ee4j.git
 ### Schede
 | Metodo HTTP | Path | Descrizione|
 | --- | --- | --- |
-| GET | /api/devices | Elenco clienti che l'hanno utilizzata |
-| POST | /api/devices | Registra una nuova scheda |
-| DELETE| /api/devices/{idScheda} | Elimina una scheda |
-| POST | /api/devices/associa | Associa una scheda a un cliente |
-| PUT | /api/devices/dissocia | Dissocia una scheda da un cliente |
-| GET | /api/devices/attive | Elenco schede attive |
+| GET | /api/devices | [Elenco clienti che l'hanno utilizzata](github.com/TheFedelino01/Proggy/wiki/API_Rest_GET_Scheda) |
+| POST | /api/devices |  [Registra una nuova scheda](github.com/TheFedelino01/Proggy/wiki/API_Rest_POST_Scheda)|
+| DELETE| /api/devices/{idScheda} | [Elimina una scheda](github.com/TheFedelino01/Proggy/wiki/API_Rest_DELETE_Scheda) |
+| POST | /api/devices/associa |  [Associa una scheda a un cliente](github.com/TheFedelino01/Proggy/wiki/API_Rest_Associa_Scheda)|
+| PUT | /api/devices/dissocia |  [Dissocia una scheda da un cliente](github.com/TheFedelino01/Proggy/wiki/API_Rest_Dissocia_Scheda)|
+| GET | /api/devices/attive |  [Elenco schede attive](github.com/TheFedelino01/Proggy/wiki/API_Rest_GET_Scheda_Attive)|
 
 ### Contatti
 | Metodo HTTP | Path | Descrizione|
@@ -23,3 +23,9 @@ Il Web Service è stato realizzato utilizzando [Jersey](https://eclipse-ee4j.git
 | --- | --- | --- |
 | GET | /api/posizioni/{idScheda} | Elenco posizioni della scheda |
 | POST | /api/posizioni | Salva posizione |
+
+### Utenti
+| Metodo HTTP | Path | Descrizione|
+| --- | --- | --- |
+| GET | /api/users/ | Login utente |
+| POST | /api/users | Crea nuovo utente |
