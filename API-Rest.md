@@ -21,11 +21,11 @@ Il Web Service è stato realizzato utilizzando [Jersey](https://eclipse-ee4j.git
 ### Posizioni
 | Metodo HTTP | Path | Descrizione|
 | --- | --- | --- |
-| GET | /api/posizioni/{idScheda} | Elenco posizioni della scheda |
-| POST | /api/posizioni | Salva posizione |
+| GET | `/api/posizioni/{idScheda}` | [Elenco posizioni della scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-GET-Posizioni) |
+| POST | `/api/posizioni` | [Salva posizione](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST-Posizioni) |
 
 ### Utenti
 | Metodo HTTP | Path | Descrizione|
 | --- | --- | --- |
-| GET | /api/users/ | Login utente |
-| POST | /api/users | Crea nuovo utente |
+| GET | `/api/users/` | [Login utente](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-GET-Utenti) |
+| POST | `/api/users` | [Crea nuovo utente](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST-Utenti) |
