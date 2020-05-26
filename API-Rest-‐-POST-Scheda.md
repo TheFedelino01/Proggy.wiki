@@ -23,7 +23,7 @@ Assicurarsi che i valori relativi al content-type siano conformi a quanto previs
   <tr>
       <td>Scheda</td>
       <td>body</td>
-      <td>Informazioni della scheda da rgistrare</td>
+      <td>Informazioni della scheda da registrare</td>
       <td>Sì</td>
       <td>
 
