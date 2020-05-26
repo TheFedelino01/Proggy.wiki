@@ -5,6 +5,9 @@ Registra una scheda
 ## Descrizione
 Consente registrare una nuova scheda presso un determinato ente
 
+Assicurarsi che i valori relativi al content-type siano conformi a quanto previsto:
+* consumes: `application/xml`
+
 ## Parametri
 <table>
 <thead>
