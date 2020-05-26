@@ -1,9 +1,9 @@
 ## PUT /api/devices/dissocia/
 
-Informazione sulla scheda
+Dissocia una scheda da un utente
 
 ## Descrizione
-Consente di avere l’elenco dei clienti che hanno utilizzato una determinata scheda
+Consente ai gestori degli enti di dissociare una scheda da un determinato utente
 
 ## Parametri
 | Nome | Collocato in | Descrizione | Richiesto | Schema |
