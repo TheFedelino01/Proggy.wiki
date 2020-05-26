@@ -5,6 +5,8 @@ Associa una scheda ad un cliente
 ## Descrizione
 Consente ai gestori degli enti di associare una scheda a un determinato utente
 
+Assicurarsi che i valori relativi al content-type siano conformi a quanto previsto:
+* produces: `application/xml`
 
 ## Parametri
 <table>
