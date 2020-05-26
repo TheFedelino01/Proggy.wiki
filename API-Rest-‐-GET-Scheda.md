@@ -5,6 +5,9 @@ Informazione sulla scheda
 ## Descrizione
 Consente di avere l’elenco dei clienti che hanno utilizzato una determinata scheda
 
+Assicurarsi che i valori relativi al content-type siano conformi a quanto previsto:
+* produces: `application/xml`
+
 ## Parametri
 | Nome | Collocato in | Descrizione | Richiesto | Schema |
 | --- | --- | --- |--- | --- |
