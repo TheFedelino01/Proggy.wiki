@@ -54,6 +54,11 @@ Consente ai gestori degli enti di associare una scheda a un determinato utente
   <td></td>
 </tr>
 <tr>
+  <td>403</td>
+  <td>Non autorizzato</td>
+  <td></td>
+</tr>
+<tr>
   <td>406</td>
   <td>Parametri errati</td>
   <td></td>
