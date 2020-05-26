@@ -1,4 +1,4 @@
-## DELETE /api/devices/associa/
+## POST /api/devices/associa/
 
 Associa una scheda ad un cliente
 
