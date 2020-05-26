@@ -5,18 +5,18 @@ Il Web Service è stato realizzato utilizzando [Jersey](https://eclipse-ee4j.git
 ### Schede
 | Metodo HTTP | Path | Descrizione|
 | --- | --- | --- |
-| GET | /api/devices | [Elenco clienti che l'hanno utilizzata](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-GET-Scheda) |
-| POST | /api/devices |  [Registra una nuova scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST-Scheda)|
-| DELETE| /api/devices/{idScheda} | [Elimina una scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-DELETE-Scheda) |
-| POST | /api/devices/associa |  [Associa una scheda a un cliente](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-Associa-Scheda)|
-| PUT | /api/devices/dissocia |  [Dissocia una scheda da un cliente](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-Dissocia-Scheda)|
-| GET | /api/devices/attive |  [Elenco schede attive](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-GET-‐-Scheda-Attive)|
+| GET | `/api/devices/{idScheda}` | [Elenco clienti che l'hanno utilizzata](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-GET-Scheda) |
+| POST | `/api/devices` |  [Registra una nuova scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST-Scheda)|
+| DELETE| `/api/devices/{idScheda}` | [Elimina una scheda](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-DELETE-Scheda) |
+| POST | `/api/devices/associa` |  [Associa una scheda a un cliente](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-Associa-Scheda)|
+| PUT | `/api/devices/dissocia` |  [Dissocia una scheda da un cliente](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-Dissocia-Scheda)|
+| GET | `/api/devices/attive` |  [Elenco schede attive](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-GET-‐-Scheda-Attive)|
 
 ### Contatti
 | Metodo HTTP | Path | Descrizione|
 | --- | --- | --- |
-| GET | /api/contatti| Elenco contatti |
-| POST | /api/contatti| Salva contatto |
+| GET | `/api/contatti`| [Elenco dei contatti ](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-GET-Contatti) |
+| POST | `/api/contatti`| [Salva contatto ](https://github.com/TheFedelino01/Proggy/wiki/API-Rest-‐-POST-Contatti) |
 
 ### Posizioni
 | Metodo HTTP | Path | Descrizione|
