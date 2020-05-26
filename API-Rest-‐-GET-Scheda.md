@@ -1,4 +1,4 @@
-## GET /api/devices
+## GET /api/devices/{idScheda}
 
 Informazione sulla scheda
 
