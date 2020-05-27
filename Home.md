@@ -36,5 +36,5 @@ Per rendere piú chiara l'idea, il principio di funzionamento (attivazione/assoc
 # Come funziona?
 Il progetto presenta un'architettura divisa in tre parti:
 * [un server centrale](https://github.com/TheFedelino01/Proggy/wiki/Server)
-* schede intelligenti
-* sito web
+* [schede intelligenti](https://github.com/TheFedelino01/Proggy/wiki/Schede)
+* [sito web](https://github.com/TheFedelino01/Proggy/wiki/sito-web)
