@@ -2,3 +2,5 @@
   * [Server](https://github.com/TheFedelino01/Proggy/wiki/Server)
     * [API Rest](https://github.com/TheFedelino01/Proggy/wiki/API-Rest)
     * [Database](https://github.com/TheFedelino01/Proggy/wiki/Database)
+  * [Schede](https://github.com/TheFedelino01/Proggy/wiki/Schede)
+  * [Sito web](https://github.com/TheFedelino01/Proggy/wiki/Sito-web)
