@@ -1,5 +1,7 @@
 Il Web Service è stato realizzato utilizzando [Jersey](https://eclipse-ee4j.github.io/jersey/), un framework open source che implementa [JAX-RS](https://en.wikipedia.org/wiki/Java_API_for_RESTful_Web_Services).
 
+La documentazione delle API può essere trovata anche [qui](https://github.com/TheFedelino01/Proggy/tree/master/Documentazione) in formato pdf.
+
 ## Descrizione API
 
 ### Schede
