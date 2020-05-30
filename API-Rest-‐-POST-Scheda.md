@@ -28,7 +28,7 @@ Assicurarsi che i valori relativi al content-type siano conformi a quanto previs
       <td>
 
 ```xml
-<xs:element name=“clienti”>
+<xs:element name=“scheda”>
    <xs:complexType>
        <xs:sequence>
 	    <xs:element name=“idScheda” type=“xs:integer” />
